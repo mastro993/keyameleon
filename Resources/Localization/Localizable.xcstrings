@@ -3176,55 +3176,55 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ما يحدث بعد أن يغيّر اختصار أو شريط القوائم أو تطبيق آخر مصدر الإدخال."
+            "value" : "تغيير مصدر الإدخال من اختصار أو شريط القوائم أو تطبيق آخر."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "What happens after a shortcut, the menu bar, or another app changes the input source."
+            "value" : "Input source changes from shortcuts, the menu bar, or other apps."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Qué ocurre cuando un atajo, la barra de menús u otra app cambia la fuente de entrada."
+            "value" : "Cambios de fuente de entrada desde atajos, la barra de menús u otras apps."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ce qui se passe quand un raccourci, la barre des menus ou une autre app change la méthode de saisie."
+            "value" : "Changements de méthode de saisie par raccourci, barre des menus ou autre app."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cosa succede quando una scorciatoia, la barra dei menu o un’altra app cambia la sorgente di input."
+            "value" : "Cambi di sorgente di input da scorciatoie, barra dei menu o altre app."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ショートカット、メニューバー、またはほかのアプリで入力ソースが変更されたあとの動作です。"
+            "value" : "ショートカット、メニューバー、ほかのアプリによる入力ソースの変更。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "단축키, 메뉴 막대 또는 다른 앱이 입력 소스를 변경한 후의 동작입니다."
+            "value" : "단축키, 메뉴 막대 또는 다른 앱에 의한 입력 소스 변경."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "通过快捷键、菜单栏或其他 App 更改输入法后的处理方式。"
+            "value" : "通过快捷键、菜单栏或其他 App 更改输入法。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "當快速鍵、選單列或其他 App 更改輸入方式後的處理方式。"
+            "value" : "透過快速鍵、選單列或其他 App 更改輸入方式。"
           }
         }
       }
@@ -3296,55 +3296,55 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "يبقى التخطيط الجديد حتى تكتب على لوحة مفاتيح أخرى."
+            "value" : "يبقى حتى تكتب على لوحة مفاتيح أخرى."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The new layout stays until you type on another keyboard."
+            "value" : "Stays until you type on another keyboard."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El nuevo diseño se mantiene hasta que escribas en otro teclado."
+            "value" : "Se mantiene hasta que escribas en otro teclado."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "La nouvelle disposition reste jusqu’à ce que vous tapiez sur un autre clavier."
+            "value" : "Reste jusqu’à ce que vous tapiez sur un autre clavier."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Il nuovo layout resta finché non digiti su un’altra tastiera."
+            "value" : "Resta finché non digiti su un’altra tastiera."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "新しいレイアウトは、別のキーボードで入力するまで維持されます。"
+            "value" : "別のキーボードで入力するまで維持されます。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "새 레이아웃은 다른 키보드로 입력할 때까지 유지됩니다."
+            "value" : "다른 키보드로 입력할 때까지 유지됩니다."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "新布局会保留，直到你在另一键盘上输入。"
+            "value" : "保留到你在另一键盘上输入。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "新佈局會保留，直到你在另一個鍵盤上輸入。"
+            "value" : "保留到你在另一個鍵盤上輸入。"
           }
         }
       }
@@ -3368,19 +3368,19 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hasta el teclado correspondiente"
+            "value" : "Hasta su teclado"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jusqu’au clavier correspondant"
+            "value" : "Jusqu’à son clavier"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fino alla tastiera corrispondente"
+            "value" : "Fino alla sua tastiera"
           }
         },
         "ja" : {
@@ -3392,7 +3392,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "일치하는 키보드까지"
+            "value" : "해당 키보드까지"
           }
         },
         "zh-Hans" : {
@@ -3416,55 +3416,55 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "يبقى التخطيط الجديد حتى تستخدم لوحة المفاتيح المعيّنة له."
+            "value" : "يبقى حتى تكتب على لوحة المفاتيح المطابقة."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The new layout stays until you use the keyboard set to it."
+            "value" : "Stays until you type on its keyboard."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El nuevo diseño se mantiene hasta que uses el teclado configurado para él."
+            "value" : "Se mantiene hasta que escribas en su teclado."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "La nouvelle disposition reste jusqu’à ce que vous utilisiez le clavier qui lui est associé."
+            "value" : "Reste jusqu’à ce que vous tapiez sur son clavier."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Il nuovo layout resta finché non usi la tastiera impostata su di esso."
+            "value" : "Resta finché non digiti sulla sua tastiera."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "新しいレイアウトは、それに対応するキーボードを使うまで維持されます。"
+            "value" : "対応するキーボードで入力するまで維持されます。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "새 레이아웃은 해당 레이아웃이 지정된 키보드를 사용할 때까지 유지됩니다."
+            "value" : "해당 키보드로 입력할 때까지 유지됩니다."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "新布局会保留，直到你使用设置为该布局的键盘。"
+            "value" : "保留到你在其对应键盘上输入。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "新佈局會保留，直到你使用設定為該佈局的鍵盤。"
+            "value" : "保留到你在其對應鍵盤上輸入。"
           }
         }
       }
@@ -3476,55 +3476,55 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "لوحة مفاتيح أخرى"
+            "value" : "أخرى"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Other keyboard"
+            "value" : "Other"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Otro teclado"
+            "value" : "Otro"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autre clavier"
+            "value" : "Autre"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Altra tastiera"
+            "value" : "Altra"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "別のキーボード"
+            "value" : "別"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "다른 키보드"
+            "value" : "다른"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "另一个键盘"
+            "value" : "其他"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "另一個鍵盤"
+            "value" : "其他"
           }
         }
       }
@@ -3536,7 +3536,7 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "العودة إلى المصدر المعيّن"
+            "value" : "العودة"
           }
         },
         "en" : {
@@ -3548,7 +3548,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Volver a la asignada"
+            "value" : "Volver"
           }
         },
         "fr" : {
@@ -3572,7 +3572,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "원래대로 전환"
+            "value" : "되돌리기"
           }
         },
         "zh-Hans" : {
@@ -3596,55 +3596,55 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "تعيد الضغطة التالية تخطيط لوحة المفاتيح هذه."
+            "value" : "تعود عند الضغطة التالية."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Your next key press restores this keyboard's layout."
+            "value" : "Next key press switches back."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "La siguiente pulsación restaura el diseño de este teclado."
+            "value" : "Vuelve con la siguiente tecla."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "La prochaine frappe rétablit la disposition de ce clavier."
+            "value" : "Se rétablit à la prochaine frappe."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Il prossimo tasto ripristina il layout di questa tastiera."
+            "value" : "Ripristina al prossimo tasto."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "次にキーを押すと、このキーボードのレイアウトに戻ります。"
+            "value" : "次のキー入力で元に戻ります。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "다음 키를 누르면 이 키보드의 레이아웃으로 돌아갑니다."
+            "value" : "다음 키 입력 시 되돌립니다."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "下一次按键会恢复此键盘的布局。"
+            "value" : "下次按键时切换回来。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "下一次按鍵會恢復此鍵盤的佈局。"
+            "value" : "下次按鍵時切換回來。"
           }
         }
       }
@@ -3656,55 +3656,55 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "لوحة المفاتيح هذه"
+            "value" : "هذه"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "This keyboard"
+            "value" : "This"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Este teclado"
+            "value" : "Este"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ce clavier"
+            "value" : "Celui-ci"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Questa tastiera"
+            "value" : "Questa"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "このキーボード"
+            "value" : "現在"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "이 키보드"
+            "value" : "현재"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此键盘"
+            "value" : "当前"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此鍵盤"
+            "value" : "目前"
           }
         }
       }
