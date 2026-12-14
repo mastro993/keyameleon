@@ -21,16 +21,16 @@ struct GeneralSettingsPane: View {
             }
 
             Section {
-                ForEach(ExternalChangeChoice.all) { choice in
-                    ExternalChangeChoiceRow(
-                        choice: choice,
-                        isSelected: model.externalChangeResponse == choice.response,
-                        action: { model.setExternalChangeResponse(choice.response) }
-                    )
-                    .listRowBackground(Theme.windowBackground)
-                }
+                ExternalChangeTiles(
+                    selection: model.externalChangeResponse,
+                    select: { model.setExternalChangeResponse($0) }
+                )
             } header: {
                 GeneralExternalChangeHeader()
+            } footer: {
+                Text(ExternalChangeChoice.choice(for: model.externalChangeResponse).caption)
+                    .font(Theme.Typography.caption)
+                    .foregroundStyle(Theme.secondary)
             }
         }
         .formStyle(.grouped)
@@ -69,6 +69,8 @@ private struct GeneralExternalChangeHeader: View {
                 .foregroundStyle(Theme.secondary)
                 .help(Text(.externalChangeDescription))
                 .accessibilityHidden(true)
+            Spacer(minLength: Theme.ExternalChangeTiles.legendSpacing)
+            ExternalChangeLegend()
         }
         .textCase(nil)
         .frame(maxWidth: .infinity, alignment: .leading)

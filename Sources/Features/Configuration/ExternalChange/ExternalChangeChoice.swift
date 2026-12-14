@@ -1,7 +1,7 @@
 import Foundation
 
-/// The Settings copy for one External Change Response row: its title and its
-/// one-line explanation.
+/// The Settings copy for one External Change Response tile: its title and the
+/// one-line explanation shown while it is selected.
 struct ExternalChangeChoice: Identifiable, Sendable {
     let response: ExternalChangeResponse
     let title: LocalizedStringResource
@@ -9,9 +9,10 @@ struct ExternalChangeChoice: Identifiable, Sendable {
 
     var id: ExternalChangeResponse { response }
 
-    /// The display order: Switch back, Until matching keyboard, Until another
-    /// keyboard. The first response is the default.
-    static let all = ExternalChangeResponse.allCases.map(Self.choice(for:))
+    /// The display order, from the shortest hold to the longest: Switch back,
+    /// Until another keyboard, Until matching keyboard. The first response is the default.
+    static let all = [ExternalChangeResponse.switchBack, .holdUntilKeyboardChange, .holdUntilMatch]
+        .map(Self.choice(for:))
 
     static func choice(for response: ExternalChangeResponse) -> ExternalChangeChoice {
         switch response {

@@ -41,7 +41,7 @@ Checklists for [Manual verification](../testing.md#manual-verification).
 
 **General**
 
-- Shows the `App` Section with the Launch at login switch, then the **After an outside change** Section with three rows, set to `Switch back` on a fresh install or after updating. Each row shows a small visual, a title, and one line of explanation. Clicking a row selects it, updates the accent checkmark, and saves immediately. With VoiceOver, each row announces its title, the selected row announces that it is selected, and the one-line explanation is the hint; the `?` tooltip explains what counts as an outside change.
+- Shows the `App` Section with the Launch at login switch, then the **After an outside change** Section with three tiles, `Switch back`, `Until another keyboard`, and `Until matching keyboard`, set to `Switch back` on a fresh install or after updating. The tile pictures play together in a loop of about eight seconds and end on the outcome: Switch back shows IT and DE, Until another keyboard US and DE, Until matching keyboard US and US. Clicking a tile moves the accent ring, updates the footer explanation, restarts the loop, and saves immediately. With Reduce Motion on, the tiles show only the outcome and stay still. With VoiceOver, each tile announces its title, the selected tile announces that it is selected, the one-line explanation is the hint, and the pictures and legend are skipped; the `?` tooltip explains what counts as an outside change.
 - Toggling Launch at login persists across a relaunch. A failed change leaves the switch at the real service state and shows an error with Open Login Items.
 - The choice persists across a relaunch.
 

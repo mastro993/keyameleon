@@ -119,7 +119,7 @@ Launchers, scripts, and the Terminal can use the same actions through URLs, for 
 | `keyameleon://select-input-source?name=U.S.` | Selects an input source by its full name as Keyameleon's pickers show it. Names follow your language: the same layout is `U.S.` in English and `USA` in Italian. The two-letter badge in the menu, such as `IT`, is not a name. |
 | `keyameleon://set-external-change-response?value=switch-back` | Sets **After an outside change** in **Settings → General**: `switch-back` (Switch back), `hold-until-match` (Until matching keyboard), or `hold-until-keyboard-change` (Until another keyboard). |
 
-Selecting an input source from a shortcut or a URL counts as a change outside Keyameleon, like picking one from the menu bar. With the default **Switch back**, your next key press on an assigned keyboard switches back; to keep the new input source, choose another row under **After an outside change**, or pause switching first. If Keyameleon is not running, a shortcut or URL opens it in the background.
+Selecting an input source from a shortcut or a URL counts as a change outside Keyameleon, like picking one from the menu bar. With the default **Switch back**, your next key press on an assigned keyboard switches back; to keep the new input source, choose another tile under **After an outside change**, or pause switching first. If Keyameleon is not running, a shortcut or URL opens it in the background.
 
 ## Privacy
 
