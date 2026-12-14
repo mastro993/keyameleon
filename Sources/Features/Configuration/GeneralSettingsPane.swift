@@ -68,9 +68,7 @@ private struct GeneralExternalChangeHeader: View {
                 .font(Theme.Typography.caption)
                 .foregroundStyle(Theme.secondary)
                 .help(Text(.externalChangeDescription))
-                .accessibilityHidden(true)
-            Spacer(minLength: Theme.ExternalChangeTiles.legendSpacing)
-            ExternalChangeLegend()
+                .accessibilityLabel(Text(.externalChangeDescription))
         }
         .textCase(nil)
         .frame(maxWidth: .infinity, alignment: .leading)

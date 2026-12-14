@@ -3169,8 +3169,68 @@
         }
       }
     },
+    "externalChangeAssignedLayoutBadge" : {
+      "comment" : "Short badge above a keyboard in an outside-change tile: the keyboard types with its own assigned layout. Keep it to one short word.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المعيّن"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Assigned"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Asignado"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Attribuée"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Assegnato"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "割り当て済み"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "지정됨"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已指定"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已指定"
+          }
+        }
+      }
+    },
     "externalChangeDescription" : {
-      "comment" : "Help tooltip for the outside-change rows: what counts as an outside change.",
+      "comment" : "Help tooltip for the outside-change tiles: what counts as an outside change.",
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
@@ -3230,7 +3290,7 @@
       }
     },
     "externalChangeHoldUntilKeyboardChange" : {
-      "comment" : "Row title: keep the new input source until the person types on a different keyboard.",
+      "comment" : "Tile title: keep the new input source until the person types on a different keyboard.",
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
@@ -3290,7 +3350,7 @@
       }
     },
     "externalChangeHoldUntilKeyboardChangeCaption" : {
-      "comment" : "One-line explanation in the Until another keyboard row.",
+      "comment" : "One-line explanation under the outside-change tiles while Until another keyboard is selected.",
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
@@ -3350,7 +3410,7 @@
       }
     },
     "externalChangeHoldUntilMatch" : {
-      "comment" : "Row title: keep the new input source until the person uses the keyboard assigned to it.",
+      "comment" : "Tile title: keep the new input source until the person uses the keyboard assigned to it.",
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
@@ -3410,7 +3470,7 @@
       }
     },
     "externalChangeHoldUntilMatchCaption" : {
-      "comment" : "One-line explanation in the Until matching keyboard row.",
+      "comment" : "One-line explanation under the outside-change tiles while Until matching keyboard is selected.",
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
@@ -3469,104 +3529,44 @@
         }
       }
     },
-    "externalChangeLegendKeyboardLayout" : {
-      "comment" : "Legend beside “After an outside change”: the gray badge color marks a keyboard's own assigned layout.",
+    "externalChangeNewLayoutBadge" : {
+      "comment" : "Short badge above a keyboard in an outside-change tile: the keyboard types with the new layout the outside change selected. Keep it to one short word.",
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "تخطيط لوحة المفاتيح"
+            "value" : "الجديد"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Keyboard's layout"
+            "value" : "New"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Diseño del teclado"
+            "value" : "Nuevo"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Disposition du clavier"
+            "value" : "Nouvelle"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Layout della tastiera"
+            "value" : "Nuovo"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "キーボードのレイアウト"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "키보드 레이아웃"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "键盘布局"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "鍵盤佈局"
-          }
-        }
-      }
-    },
-    "externalChangeLegendNewLayout" : {
-      "comment" : "Legend beside “After an outside change”: the blue badge color marks the layout the outside change switched to.",
-      "extractionState" : "manual",
-      "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "التخطيط الجديد"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "New layout"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nuevo diseño"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nouvelle disposition"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nuovo layout"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "新しいレイアウト"
+            "value" : "新規"
           }
         },
         "ko" : {
@@ -3590,127 +3590,67 @@
       }
     },
     "externalChangeOtherKeyboard" : {
-      "comment" : "Short label under a keyboard symbol in an outside-change tile: a second keyboard, set to a different layout.",
+      "comment" : "Label under the second keyboard in an outside-change tile: a different keyboard with its own assigned layout.",
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "أخرى"
+            "value" : "لوحة مفاتيح أخرى"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Other"
+            "value" : "Other keyboard"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Otro"
+            "value" : "Otro teclado"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autre"
+            "value" : "Autre clavier"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Altra"
+            "value" : "Altra tastiera"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "別"
+            "value" : "別のキーボード"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "다른"
+            "value" : "다른 키보드"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "其他"
+            "value" : "另一个键盘"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "其他"
-          }
-        }
-      }
-    },
-    "externalChangeSameKeyboard" : {
-      "comment" : "Short label under a keyboard symbol in an outside-change tile: the keyboard being typed on when the input source changes.",
-      "extractionState" : "manual",
-      "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "نفسها"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Same"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mismo"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Même"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Stessa"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "同じ"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "동일"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "同一"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "同一"
+            "value" : "另一個鍵盤"
           }
         }
       }
     },
     "externalChangeSwitchBack" : {
-      "comment" : "Row title: Keyameleon switches back on the next key press.",
+      "comment" : "Tile title: Keyameleon switches back on the next key press.",
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
@@ -3770,7 +3710,7 @@
       }
     },
     "externalChangeSwitchBackCaption" : {
-      "comment" : "One-line explanation in the Switch back row.",
+      "comment" : "One-line explanation under the outside-change tiles while Switch back is selected.",
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
@@ -3829,8 +3769,68 @@
         }
       }
     },
+    "externalChangeThisKeyboard" : {
+      "comment" : "Label under the first keyboard in an outside-change tile: the keyboard someone was typing on when the input source changed.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لوحة المفاتيح هذه"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This keyboard"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Este teclado"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce clavier"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Questa tastiera"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このキーボード"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 키보드"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此键盘"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此鍵盤"
+          }
+        }
+      }
+    },
     "externalChangeTitle" : {
-      "comment" : "Setting label above the External Change Response rows.",
+      "comment" : "Setting label above the External Change Response tiles.",
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {

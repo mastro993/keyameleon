@@ -1,27 +1,20 @@
 import SwiftUI
 
-/// One selectable External Change Response: its animated picture above its title.
-@MainActor
+/// One selectable External Change Response: its picture above its title.
 struct ExternalChangeTile: View {
     let choice: ExternalChangeChoice
     let isSelected: Bool
-    let playhead: ExternalChangeStory.Playhead
-    let animates: Bool
     let action: () -> Void
 
     var body: some View {
         Button(action: action) {
             VStack(spacing: Theme.ExternalChangeTiles.titleSpacing) {
-                ExternalChangeTileArt(
-                    story: ExternalChangeStory(response: choice.response),
-                    playhead: playhead,
-                    animates: animates
-                )
-                .overlay {
-                    if isSelected {
-                        ExternalChangeTileSelection()
+                ExternalChangeTileArt(choice: choice)
+                    .overlay {
+                        if isSelected {
+                            ExternalChangeTileSelection()
+                        }
                     }
-                }
 
                 Text(choice.title)
                     .font(Theme.Typography.caption)
@@ -55,15 +48,9 @@ private struct ExternalChangeTileSelection: View {
 
 #if DEBUG
 #Preview("External change tile selected") {
-    ExternalChangeTile(
-        choice: .choice(for: .holdUntilMatch),
-        isSelected: true,
-        playhead: ExternalChangeStory.Playhead(),
-        animates: false,
-        action: {}
-    )
-    .padding()
-    .frame(width: 200)
-    .background(Theme.windowBackground)
+    ExternalChangeTile(choice: .choice(for: .holdUntilMatch), isSelected: true, action: {})
+        .padding()
+        .frame(width: 200)
+        .background(Theme.windowBackground)
 }
 #endif

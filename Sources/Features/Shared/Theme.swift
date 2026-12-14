@@ -24,8 +24,6 @@ enum Theme {
     static let success = Color("OnboardingSuccess")
     static let successText = Color("OnboardingSuccessText")
     static let textOnAccent = Color.white
-    /// The outline of an empty slot and the edge of a neutral swatch.
-    static let track = Color("Track")
 
     enum Menu {
         static let accent = Color.accentColor
@@ -78,7 +76,8 @@ enum Theme {
         static let titleSpacing: CGFloat = 8
         static let artHeight: CGFloat = 92
         static let artRadius: CGFloat = 8
-        static let keyboardSpacing: CGFloat = 20
+        static let artPadding: CGFloat = 10
+        static let keyboardSpacing: CGFloat = 8
         static let keyboardPartSpacing: CGFloat = 4
         static let selectionWidth: CGFloat = 3
         static let selectionGap: CGFloat = 2
@@ -86,10 +85,6 @@ enum Theme {
         static let badgeHeight: CGFloat = 18
         static let badgeInset: CGFloat = 5
         static let badgeRadius: CGFloat = 4
-        static let legendSpacing: CGFloat = 12
-        static let legendItemSpacing: CGFloat = 5
-        static let legendSwatchSize: CGFloat = 10
-        static let legendSwatchRadius: CGFloat = 3
     }
 
     // MARK: Metrics

@@ -1,61 +1,37 @@
 import SwiftUI
 
-/// One keyboard in a tile: its layout badge above a keyboard symbol and its name.
-/// The keyboard being typed on turns accent and dips.
+/// One keyboard in a tile: the layout it types with above a keyboard symbol and its name.
 struct ExternalChangeTileKeyboard: View {
-    let keyboard: ExternalChangeStory.Keyboard
-    let layout: ExternalChangeStory.Layout?
-    let isPressed: Bool
-    let badgeAnimation: ExternalChangeAnimation
-    let pressAnimation: ExternalChangeAnimation
-    let tintAnimation: Animation?
-    let trigger: Int
+    let title: LocalizedStringResource
+    let outcome: ExternalChangeChoice.Outcome
 
     var body: some View {
         VStack(spacing: Theme.ExternalChangeTiles.keyboardPartSpacing) {
-            ExternalChangeLayoutBadge(layout: layout)
-                .modifier(ExternalChangeAnimationEffect(animation: badgeAnimation, trigger: trigger))
+            ExternalChangeLayoutBadge(outcome: outcome)
 
             Image(systemName: "keyboard")
                 .font(.title)
-                .animation(tintAnimation) { $0.foregroundStyle(tint) }
-                .modifier(ExternalChangeAnimationEffect(animation: pressAnimation, trigger: trigger))
+                .foregroundStyle(Theme.muted)
 
-            Text(keyboard == .same ? .externalChangeSameKeyboard : .externalChangeOtherKeyboard)
+            Text(title)
                 .font(Theme.Typography.tileLabel)
-                .lineLimit(1)
-                .animation(tintAnimation) { $0.foregroundStyle(tint) }
+                .foregroundStyle(Theme.muted)
+                .multilineTextAlignment(.center)
+                .lineLimit(2)
+                .fixedSize(horizontal: false, vertical: true)
         }
-    }
-
-    private var tint: Color {
-        isPressed ? Theme.accent : Theme.muted
+        .frame(maxWidth: .infinity)
     }
 }
 
 #if DEBUG
 #Preview("External change tile keyboards") {
     HStack(spacing: Theme.ExternalChangeTiles.keyboardSpacing) {
-        ExternalChangeTileKeyboard(
-            keyboard: .same,
-            layout: .unitedStates,
-            isPressed: true,
-            badgeAnimation: .still,
-            pressAnimation: .still,
-            tintAnimation: nil,
-            trigger: 0
-        )
-        ExternalChangeTileKeyboard(
-            keyboard: .other,
-            layout: nil,
-            isPressed: false,
-            badgeAnimation: .still,
-            pressAnimation: .still,
-            tintAnimation: nil,
-            trigger: 0
-        )
+        ExternalChangeTileKeyboard(title: .externalChangeThisKeyboard, outcome: .newLayout)
+        ExternalChangeTileKeyboard(title: .externalChangeOtherKeyboard, outcome: .assignedLayout)
     }
     .padding()
+    .frame(width: 180)
     .background(Theme.surface)
 }
 #endif

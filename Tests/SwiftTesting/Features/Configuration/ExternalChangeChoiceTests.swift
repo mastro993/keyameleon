@@ -15,3 +15,22 @@ func externalChangeChoiceLookupMatchesResponse() {
         #expect(ExternalChangeChoice.choice(for: response).response == response)
     }
 }
+
+@Test(
+    "Each tile shows which layout this keyboard and another keyboard type with after an outside change",
+    arguments: [
+        (ExternalChangeResponse.switchBack, ExternalChangeChoice.Outcome.assignedLayout, ExternalChangeChoice.Outcome.assignedLayout),
+        (.holdUntilKeyboardChange, .newLayout, .assignedLayout),
+        (.holdUntilMatch, .newLayout, .newLayout),
+    ]
+)
+func externalChangeChoiceOutcomes(
+    response: ExternalChangeResponse,
+    thisKeyboard: ExternalChangeChoice.Outcome,
+    otherKeyboard: ExternalChangeChoice.Outcome
+) {
+    let choice = ExternalChangeChoice.choice(for: response)
+
+    #expect(choice.thisKeyboard == thisKeyboard)
+    #expect(choice.otherKeyboard == otherKeyboard)
+}
