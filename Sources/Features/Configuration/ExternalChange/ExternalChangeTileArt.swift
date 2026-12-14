@@ -7,8 +7,8 @@ struct ExternalChangeTileArt: View {
 
     var body: some View {
         HStack(alignment: .top, spacing: Theme.ExternalChangeTiles.keyboardSpacing) {
-            ExternalChangeTileKeyboard(title: .externalChangeThisKeyboard, outcome: choice.thisKeyboard)
-            ExternalChangeTileKeyboard(title: .externalChangeOtherKeyboard, outcome: choice.otherKeyboard)
+            ExternalChangeTileKeyboard(title: .externalChangeThisKeyboard, layout: choice.thisKeyboard)
+            ExternalChangeTileKeyboard(title: .externalChangeOtherKeyboard, layout: choice.otherKeyboard)
         }
         .padding(Theme.ExternalChangeTiles.artPadding)
         .frame(maxWidth: .infinity, minHeight: Theme.ExternalChangeTiles.artHeight)

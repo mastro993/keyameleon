@@ -2,21 +2,34 @@ import Foundation
 
 /// One External Change Response tile: its title, the explanation shown while
 /// it is selected, and the layout each keyboard types with after an outside change.
+///
+/// The tiles share one example: this keyboard is assigned Italian, the other
+/// keyboard German, and the outside change selects U.S.
 struct ExternalChangeChoice: Identifiable, Sendable {
-    /// The layout a keyboard types with after an outside change.
-    enum Outcome: Sendable {
-        /// The Input Source the outside change selected.
-        case newLayout
-        /// The keyboard's own Keyboard Assignment.
-        case assignedLayout
+    enum Layout: Sendable {
+        case italian
+        case unitedStates
+        case german
+
+        /// The badge text, as the menu bar shows a locale code.
+        var code: String {
+            switch self {
+            case .italian: "IT"
+            case .unitedStates: "US"
+            case .german: "DE"
+            }
+        }
+
+        /// Whether this is the layout the outside change selected.
+        var isNew: Bool { self == .unitedStates }
     }
 
     let response: ExternalChangeResponse
     let title: LocalizedStringResource
     let caption: LocalizedStringResource
     /// The keyboard someone was typing on when the outside change happened.
-    let thisKeyboard: Outcome
-    let otherKeyboard: Outcome
+    let thisKeyboard: Layout
+    let otherKeyboard: Layout
 
     var id: ExternalChangeResponse { response }
 
@@ -32,24 +45,24 @@ struct ExternalChangeChoice: Identifiable, Sendable {
                 response: .switchBack,
                 title: .externalChangeSwitchBack,
                 caption: .externalChangeSwitchBackCaption,
-                thisKeyboard: .assignedLayout,
-                otherKeyboard: .assignedLayout
+                thisKeyboard: .italian,
+                otherKeyboard: .german
             )
         case .holdUntilKeyboardChange:
             ExternalChangeChoice(
                 response: .holdUntilKeyboardChange,
                 title: .externalChangeHoldUntilKeyboardChange,
                 caption: .externalChangeHoldUntilKeyboardChangeCaption,
-                thisKeyboard: .newLayout,
-                otherKeyboard: .assignedLayout
+                thisKeyboard: .unitedStates,
+                otherKeyboard: .german
             )
         case .holdUntilMatch:
             ExternalChangeChoice(
                 response: .holdUntilMatch,
                 title: .externalChangeHoldUntilMatch,
                 caption: .externalChangeHoldUntilMatchCaption,
-                thisKeyboard: .newLayout,
-                otherKeyboard: .newLayout
+                thisKeyboard: .unitedStates,
+                otherKeyboard: .unitedStates
             )
         }
     }

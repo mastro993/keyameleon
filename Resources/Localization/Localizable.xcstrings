@@ -3169,66 +3169,6 @@
         }
       }
     },
-    "externalChangeAssignedLayoutBadge" : {
-      "comment" : "Short badge above a keyboard in an outside-change tile: the keyboard types with its own assigned layout. Keep it to one short word.",
-      "extractionState" : "manual",
-      "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "المعيّن"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Assigned"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Asignado"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Attribuée"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Assegnato"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "割り当て済み"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "지정됨"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已指定"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已指定"
-          }
-        }
-      }
-    },
     "externalChangeDescription" : {
       "comment" : "Help tooltip for the outside-change tiles: what counts as an outside change.",
       "extractionState" : "manual",
@@ -3529,68 +3469,8 @@
         }
       }
     },
-    "externalChangeNewLayoutBadge" : {
-      "comment" : "Short badge above a keyboard in an outside-change tile: the keyboard types with the new layout the outside change selected. Keep it to one short word.",
-      "extractionState" : "manual",
-      "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "الجديد"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "New"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nuevo"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nouvelle"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nuovo"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "新規"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "새 레이아웃"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "新布局"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "新佈局"
-          }
-        }
-      }
-    },
     "externalChangeOtherKeyboard" : {
-      "comment" : "Label under the second keyboard in an outside-change tile: a different keyboard with its own assigned layout.",
+      "comment" : "Label under the second keyboard in an outside-change tile: a different keyboard, assigned another layout.",
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {

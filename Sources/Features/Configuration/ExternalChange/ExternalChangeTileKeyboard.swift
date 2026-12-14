@@ -3,11 +3,11 @@ import SwiftUI
 /// One keyboard in a tile: the layout it types with above a keyboard symbol and its name.
 struct ExternalChangeTileKeyboard: View {
     let title: LocalizedStringResource
-    let outcome: ExternalChangeChoice.Outcome
+    let layout: ExternalChangeChoice.Layout
 
     var body: some View {
         VStack(spacing: Theme.ExternalChangeTiles.keyboardPartSpacing) {
-            ExternalChangeLayoutBadge(outcome: outcome)
+            ExternalChangeLayoutBadge(layout: layout)
 
             Image(systemName: "keyboard")
                 .font(.title)
@@ -27,8 +27,8 @@ struct ExternalChangeTileKeyboard: View {
 #if DEBUG
 #Preview("External change tile keyboards") {
     HStack(spacing: Theme.ExternalChangeTiles.keyboardSpacing) {
-        ExternalChangeTileKeyboard(title: .externalChangeThisKeyboard, outcome: .newLayout)
-        ExternalChangeTileKeyboard(title: .externalChangeOtherKeyboard, outcome: .assignedLayout)
+        ExternalChangeTileKeyboard(title: .externalChangeThisKeyboard, layout: .unitedStates)
+        ExternalChangeTileKeyboard(title: .externalChangeOtherKeyboard, layout: .german)
     }
     .padding()
     .frame(width: 180)

@@ -1,21 +1,19 @@
 import SwiftUI
 
-/// The layout a keyboard types with in a tile: a filled accent `New` badge for
-/// the Input Source the outside change selected, a neutral `Assigned` badge for
-/// the keyboard's own.
+/// The layout a keyboard types with in a tile, as a locale code: filled accent
+/// for the layout the outside change selected, neutral for a keyboard's own.
 struct ExternalChangeLayoutBadge: View {
-    let outcome: ExternalChangeChoice.Outcome
+    let layout: ExternalChangeChoice.Layout
 
     var body: some View {
-        Text(outcome == .newLayout ? .externalChangeNewLayoutBadge : .externalChangeAssignedLayoutBadge)
+        Text(verbatim: layout.code)
             .font(Theme.Typography.layoutBadge)
-            .foregroundStyle(outcome == .newLayout ? Theme.textOnAccent : Theme.secondary)
-            .lineLimit(1)
-            .minimumScaleFactor(0.8)
+            .foregroundStyle(layout.isNew ? Theme.textOnAccent : Theme.secondary)
+            .fixedSize()
             .padding(.horizontal, Theme.ExternalChangeTiles.badgeInset)
             .frame(minWidth: Theme.ExternalChangeTiles.badgeWidth, minHeight: Theme.ExternalChangeTiles.badgeHeight)
             .background(
-                outcome == .newLayout ? Theme.button : Theme.chip,
+                layout.isNew ? Theme.button : Theme.chip,
                 in: .rect(cornerRadius: Theme.ExternalChangeTiles.badgeRadius)
             )
     }
@@ -24,8 +22,9 @@ struct ExternalChangeLayoutBadge: View {
 #if DEBUG
 #Preview("Layout badges") {
     HStack {
-        ExternalChangeLayoutBadge(outcome: .newLayout)
-        ExternalChangeLayoutBadge(outcome: .assignedLayout)
+        ExternalChangeLayoutBadge(layout: .italian)
+        ExternalChangeLayoutBadge(layout: .unitedStates)
+        ExternalChangeLayoutBadge(layout: .german)
     }
     .padding()
     .background(Theme.surface)
