@@ -64,27 +64,6 @@ enum Theme {
         static let subheadline = Font.subheadline
         /// Chip and badge labels.
         static let chip = Font.caption2.weight(.bold)
-        /// A layout badge in the External Change Response tiles.
-        static let layoutBadge = Font.subheadline.weight(.bold)
-        /// The keyboard name under a tile's keyboard symbol.
-        static let tileLabel = Font.caption
-    }
-
-    /// The External Change Response tiles in Settings › General.
-    enum ExternalChangeTiles {
-        static let tileSpacing: CGFloat = 14
-        static let titleSpacing: CGFloat = 8
-        static let artHeight: CGFloat = 92
-        static let artRadius: CGFloat = 8
-        static let artPadding: CGFloat = 10
-        static let keyboardSpacing: CGFloat = 8
-        static let keyboardPartSpacing: CGFloat = 4
-        static let selectionWidth: CGFloat = 3
-        static let selectionGap: CGFloat = 2
-        static let badgeWidth: CGFloat = 26
-        static let badgeHeight: CGFloat = 18
-        static let badgeInset: CGFloat = 5
-        static let badgeRadius: CGFloat = 4
     }
 
     // MARK: Metrics

@@ -15,22 +15,41 @@ struct GeneralSettingsPane: View {
                 }
                 .toggleStyle(.switch)
             } header: {
-                GeneralSectionHeader(title: .generalAppSection)
+                Text(.generalAppSection)
+                    .font(Theme.Typography.sectionTitle)
+                    .foregroundStyle(Theme.primary)
             } footer: {
                 LaunchAtLoginFooter(hasError: model.launchAtLoginError != nil)
             }
 
             Section {
-                ExternalChangeTiles(
-                    selection: model.externalChangeResponse,
-                    select: { model.setExternalChangeResponse($0) }
-                )
+                HStack {
+                    Text(.externalChangeTitle)
+                        .font(Theme.Typography.rowTitle)
+                        .foregroundStyle(Theme.primary)
+                    Image(systemName: "questionmark.circle")
+                        .foregroundStyle(Theme.secondary)
+                        .help(Text(.externalChangeDescription))
+                        .accessibilityLabel(Text(.externalChangeDescription))
+                    Spacer()
+                    PopUpPicker(
+                        accessibilityLabel: String(localized: .externalChangeTitle),
+                        options: Self.responses.map { PopUpPicker.Option(title: String(localized: $0.title)) },
+                        selectedIndex: Self.responses.firstIndex { $0.response == model.externalChangeResponse },
+                        onSelect: { model.setExternalChangeResponse(Self.responses[$0].response) }
+                    )
+                    .fixedSize()
+                }
             } header: {
-                GeneralExternalChangeHeader()
+                Text(.generalSwitchingSection)
+                    .font(Theme.Typography.sectionTitle)
+                    .foregroundStyle(Theme.primary)
             } footer: {
-                Text(ExternalChangeChoice.choice(for: model.externalChangeResponse).caption)
-                    .font(Theme.Typography.caption)
-                    .foregroundStyle(Theme.secondary)
+                if model.externalChangeResponse != .switchBack {
+                    Text(.externalChangeHoldFooter)
+                        .font(Theme.Typography.caption)
+                        .foregroundStyle(Theme.secondary)
+                }
             }
         }
         .formStyle(.grouped)
@@ -45,34 +64,13 @@ struct GeneralSettingsPane: View {
             set: { model.setLaunchAtLoginEnabled($0) }
         )
     }
-}
 
-private struct GeneralSectionHeader: View {
-    let title: LocalizedStringResource
-
-    var body: some View {
-        Text(title)
-            .font(Theme.Typography.sectionTitle)
-            .foregroundStyle(Theme.primary)
-            .textCase(nil)
-    }
-}
-
-private struct GeneralExternalChangeHeader: View {
-    var body: some View {
-        HStack(spacing: 4) {
-            Text(.externalChangeTitle)
-                .font(Theme.Typography.sectionTitle)
-                .foregroundStyle(Theme.primary)
-            Image(systemName: "questionmark.circle")
-                .font(Theme.Typography.caption)
-                .foregroundStyle(Theme.secondary)
-                .help(Text(.externalChangeDescription))
-                .accessibilityLabel(Text(.externalChangeDescription))
-        }
-        .textCase(nil)
-        .frame(maxWidth: .infinity, alignment: .leading)
-    }
+    /// How long an outside change is kept, from the shortest to the longest.
+    private static let responses: [(response: ExternalChangeResponse, title: LocalizedStringResource)] = [
+        (.switchBack, .externalChangeSwitchBack),
+        (.holdUntilKeyboardChange, .externalChangeHoldUntilKeyboardChange),
+        (.holdUntilMatch, .externalChangeHoldUntilMatch)
+    ]
 }
 
 #if DEBUG
@@ -80,29 +78,21 @@ private struct GeneralExternalChangeHeader: View {
     GeneralSettingsPane(
         model: PreviewFixtures.general(launchAtLoginEnabled: true)
     )
-    .frame(width: 620, height: 540)
+    .frame(width: 620, height: 400)
 }
 
 #Preview("General pane holding until keyboard change") {
     GeneralSettingsPane(
         model: PreviewFixtures.general(externalChangeResponse: .holdUntilKeyboardChange)
     )
-    .frame(width: 620, height: 540)
-}
-
-#Preview("General pane large text") {
-    GeneralSettingsPane(
-        model: PreviewFixtures.general(externalChangeResponse: .holdUntilMatch)
-    )
-    .frame(width: 620, height: 540)
-    .environment(\.dynamicTypeSize, .xxxLarge)
+    .frame(width: 620, height: 400)
 }
 
 #Preview("General pane launch error") {
     GeneralSettingsPane(
         model: PreviewFixtures.general(launchAtLoginFailure: true)
     )
-    .frame(width: 620, height: 540)
+    .frame(width: 620, height: 400)
     .preferredColorScheme(.dark)
 }
 #endif

@@ -21,7 +21,7 @@ no computed-property subviews (extract a `View` struct), no fixed font sizes (Dy
 hard-coded padding or stack spacing unless the design requires it, no `AnyView`, no `GeometryReader`
 when `containerRelativeFrame()` or `visualEffect()` works, no AppKit colors, `ForEach(x.enumerated(), ...)`
 without `Array(...)`, `.scrollIndicators(.hidden)`, `ScrollPosition` over `ScrollViewReader`,
-and image buttons with a text label. Input Source selectors in Settings and Guided setup must use `PopUpPicker`
+and image buttons with a text label. Settings and Guided setup selectors must use `PopUpPicker`
 (`NSPopUpButton` + `.flexiblePush`); SwiftUI `Picker` and bordered `Menu` in a grouped `Form` hide
 the System Settings pop-up box at rest on macOS 26. Check accessibility: VoiceOver labels and values,
 Reduce Motion, Increase Contrast, and larger text without clipping. Colors and type come from `Theme`;

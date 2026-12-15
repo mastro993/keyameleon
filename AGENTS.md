@@ -21,7 +21,7 @@ Do not restate these as new rules. If they fire, follow the existing `Sources` p
 
 - **Safety audit** (`./Scripts/run.sh audit`): monitor-only input, no telemetry or networking beyond Sparkle, no Key Content in the log pipeline, no `CFArrayGetValueAtIndex`.
 - **SwiftLint** (`./Scripts/run.sh lint`, strict, no baseline): modern Swift/SwiftUI APIs, no `ObservableObject` / GCD / `String(format:)` / SwiftUI `Picker(`, and the other custom rules in [`.swiftlint.yml`](.swiftlint.yml).
-- **Source policy** (`Tests/Scripts/test_source_policy.py`, also the Linux **Source policy** CI job): Debug and Release bundle IDs stay distinct, only Release imports the legacy store, the Sparkle feed path stays lowercase, Input Source selectors use `PopUpPicker`, hosted tests skip live surfaces, Input Monitoring relaunch is a process argument.
+- **Source policy** (`Tests/Scripts/test_source_policy.py`, also the Linux **Source policy** CI job): Debug and Release bundle IDs stay distinct, only Release imports the legacy store, the Sparkle feed path stays lowercase, Settings/setup use `PopUpPicker`, hosted tests skip live surfaces, Input Monitoring relaunch is a process argument.
 - **Compiler**: Swift 6 complete concurrency checking, warnings as errors.
 
 SwiftUI details the linter cannot see still follow the existing screens: extract `View` structs rather than computed-property subviews, prefer Dynamic Type over fixed font sizes, avoid hard-coded padding unless the design requires it, and put view logic in testable models. One type per file, grouped by feature.
@@ -32,7 +32,7 @@ SwiftUI details the linter cannot see still follow the existing screens: extract
 2. **Persistence fails closed.** Never delete, recreate, or substitute unreadable user data. Never import `Application Support/default.store` into a Debug identity. Leave mixed or foreign SwiftData stores alone.
 3. **Physical Keyboard Identity** follows [`docs/choices/physical-keyboards.md`](docs/choices/physical-keyboards.md#identity): serial number, else Bluetooth address, else vendor and product IDs (both nonzero). CoreHID software IDs are not identity. A changed identity never moves saved data, except the one-time built-in migration in ADR 0003.
 4. **Do not merge Debug and Release identities** (ADR 0008). macOS keeps one Input Monitoring row per bundle ID; a shared ID has wiped grants and user data.
-5. **Input Source selectors** in Settings and Guided setup use `PopUpPicker` (`NSPopUpButton` + `.flexiblePush`). SwiftUI `Picker` and bordered `Menu` in a grouped `Form` hide the System Settings pop-up box at rest on macOS 26.
+5. **Settings and Guided setup selectors** use `PopUpPicker` (`NSPopUpButton` + `.flexiblePush`). SwiftUI `Picker` and bordered `Menu` in a grouped `Form` hide the System Settings pop-up box at rest on macOS 26.
 6. **Behavior changes** update `docs/choices.md` and `docs/testing.md` in the same PR, and add a regression that failed before the fix.
 7. **Bot review comments are hints.** Verify each finding against the ADRs and `docs/choices.md` before applying it. Over-corrections (sticky shared identity, extra TCC confirmation, merging identities because “the mechanism is no longer needed”) have been rejected.
 
