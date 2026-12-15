@@ -41,7 +41,7 @@ Checklists for [Manual verification](../testing.md#manual-verification).
 
 **General**
 
-- Shows the `App` heading and the Launch at login switch, then the `Switching` heading with the **When input source changes externally** picker and its full-width description, set to `Switch back` on a fresh install or after updating.
+- Shows the `App` heading and the Launch at login switch, then the `Switching` heading with the **Keep outside changes** picker, set to `Until next key press` on a fresh install or after updating. Its options read `Until next key press`, `Until another keyboard`, and `Until its keyboard`, in that order. Hovering the `?` shows what counts as an outside change, and VoiceOver reads the same text on it. Choosing either `Until` keyboard option shows the footer `Switching apps also ends it.`; choosing `Until next key press` hides it.
 - Toggling Launch at login persists across a relaunch. A failed change leaves the switch at the real service state and shows an error with Open Login Items.
 - The choice persists across a relaunch.
 

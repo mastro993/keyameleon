@@ -23,29 +23,33 @@ struct GeneralSettingsPane: View {
             }
 
             Section {
-                VStack(alignment: .leading) {
-                    HStack {
-                        Text(.externalChangeTitle)
-                            .font(Theme.Typography.rowTitle)
-                            .foregroundStyle(Theme.primary)
-                        Spacer()
-                        PopUpPicker(
-                            accessibilityLabel: String(localized: .externalChangeTitle),
-                            options: Self.responses.map { PopUpPicker.Option(title: String(localized: $0.title)) },
-                            selectedIndex: Self.responses.firstIndex { $0.response == model.externalChangeResponse },
-                            onSelect: { model.setExternalChangeResponse(Self.responses[$0].response) }
-                        )
-                        .fixedSize()
-                    }
-                    Text(.externalChangeDescription)
-                        .font(Theme.Typography.caption)
+                HStack {
+                    Text(.externalChangeTitle)
+                        .font(Theme.Typography.rowTitle)
+                        .foregroundStyle(Theme.primary)
+                    Image(systemName: "questionmark.circle")
                         .foregroundStyle(Theme.secondary)
-                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .help(Text(.externalChangeDescription))
+                        .accessibilityLabel(Text(.externalChangeDescription))
+                    Spacer()
+                    PopUpPicker(
+                        accessibilityLabel: String(localized: .externalChangeTitle),
+                        options: Self.responses.map { PopUpPicker.Option(title: String(localized: $0.title)) },
+                        selectedIndex: Self.responses.firstIndex { $0.response == model.externalChangeResponse },
+                        onSelect: { model.setExternalChangeResponse(Self.responses[$0].response) }
+                    )
+                    .fixedSize()
                 }
             } header: {
                 Text(.generalSwitchingSection)
                     .font(Theme.Typography.sectionTitle)
                     .foregroundStyle(Theme.primary)
+            } footer: {
+                if model.externalChangeResponse != .switchBack {
+                    Text(.externalChangeHoldFooter)
+                        .font(Theme.Typography.caption)
+                        .foregroundStyle(Theme.secondary)
+                }
             }
         }
         .formStyle(.grouped)
@@ -61,10 +65,11 @@ struct GeneralSettingsPane: View {
         )
     }
 
+    /// How long an outside change is kept, from the shortest to the longest.
     private static let responses: [(response: ExternalChangeResponse, title: LocalizedStringResource)] = [
         (.switchBack, .externalChangeSwitchBack),
-        (.holdUntilMatch, .externalChangeHoldUntilMatch),
-        (.holdUntilKeyboardChange, .externalChangeHoldUntilKeyboardChange)
+        (.holdUntilKeyboardChange, .externalChangeHoldUntilKeyboardChange),
+        (.holdUntilMatch, .externalChangeHoldUntilMatch)
     ]
 }
 

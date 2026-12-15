@@ -3170,301 +3170,361 @@
       }
     },
     "externalChangeDescription" : {
-      "comment" : "Explanation below the external change setting.",
+      "comment" : "Tooltip and VoiceOver label of the help icon beside Keep outside changes: what counts as an outside change.",
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ما يحدث بعد أن يغيّر اختصار أو شريط القوائم أو تطبيق آخر مصدر الإدخال."
+            "value" : "تغيير مصدر الإدخال من اختصار أو شريط القوائم أو تطبيق آخر."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "What happens after a shortcut, the menu bar, or another app changes the input source."
+            "value" : "Input source changes from shortcuts, the menu bar, or other apps."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Qué ocurre cuando un atajo, la barra de menús u otra app cambia la fuente de entrada."
+            "value" : "Cambios de fuente de entrada desde atajos, la barra de menús u otras apps."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ce qui se passe quand un raccourci, la barre des menus ou une autre app change la méthode de saisie."
+            "value" : "Changements de méthode de saisie par raccourci, barre des menus ou autre app."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cosa succede quando una scorciatoia, la barra dei menu o un’altra app cambia la sorgente di input."
+            "value" : "Cambi di sorgente di input da scorciatoie, barra dei menu o altre app."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ショートカット、メニューバー、またはほかのアプリで入力ソースが変更されたあとの動作です。"
+            "value" : "ショートカット、メニューバー、ほかのアプリによる入力ソースの変更。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "단축키, 메뉴 막대 또는 다른 앱이 입력 소스를 변경한 후의 동작입니다."
+            "value" : "단축키, 메뉴 막대 또는 다른 앱에 의한 입력 소스 변경."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "通过快捷键、菜单栏或其他 App 更改输入法后的处理方式。"
+            "value" : "通过快捷键、菜单栏或其他 App 更改输入法。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "當快速鍵、選單列或其他 App 更改輸入方式後的處理方式。"
+            "value" : "透過快速鍵、選單列或其他 App 更改輸入方式。"
+          }
+        }
+      }
+    },
+    "externalChangeHoldFooter" : {
+      "comment" : "Footer under Keep outside changes while a hold option is selected: switching apps also ends the hold.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تبديل التطبيقات ينهيه أيضًا."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Switching apps also ends it."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cambiar de app también lo termina."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Changer d’app y met aussi fin."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anche cambiare app lo interrompe."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリを切り替えても終了します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱을 전환해도 끝납니다."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "切换 App 也会结束。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "切換 App 也會結束。"
           }
         }
       }
     },
     "externalChangeHoldUntilKeyboardChange" : {
-      "comment" : "External change option: keep the new input source until the person types on a different keyboard.",
+      "comment" : "Pop-up option for Keep outside changes: kept until you type on a different keyboard.",
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "الإبقاء حتى استخدام لوحة مفاتيح أخرى"
+            "value" : "حتى لوحة مفاتيح أخرى"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Keep until another keyboard"
+            "value" : "Until another keyboard"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mantener hasta usar otro teclado"
+            "value" : "Hasta otro teclado"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Conserver jusqu’au changement de clavier"
+            "value" : "Jusqu’à un autre clavier"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mantieni fino a un’altra tastiera"
+            "value" : "Fino a un’altra tastiera"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "別のキーボードで入力するまで維持"
+            "value" : "別のキーボードまで"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "다른 키보드를 사용할 때까지 유지"
+            "value" : "다른 키보드까지"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "保留至换用其他键盘"
+            "value" : "直到另一键盘"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "保留到使用其他鍵盤"
+            "value" : "直到另一個鍵盤"
           }
         }
       }
     },
     "externalChangeHoldUntilMatch" : {
-      "comment" : "External change option: keep the new input source until the person types on a keyboard assigned to it.",
+      "comment" : "Pop-up option for Keep outside changes: kept until you type on a keyboard assigned to the new input source.",
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "الإبقاء حتى استخدام لوحة المفاتيح المطابقة"
+            "value" : "حتى لوحة المفاتيح المطابقة"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Keep until matching keyboard"
+            "value" : "Until its keyboard"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mantener hasta usar su teclado"
+            "value" : "Hasta su teclado"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Conserver jusqu’au clavier correspondant"
+            "value" : "Jusqu’à son clavier"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mantieni fino a una tastiera corrispondente"
+            "value" : "Fino alla sua tastiera"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "対応するキーボードで入力するまで維持"
+            "value" : "対応するキーボードまで"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "지정된 키보드를 사용할 때까지 유지"
+            "value" : "해당 키보드까지"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "保留至使用对应的键盘"
+            "value" : "直到对应的键盘"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "保留到使用對應的鍵盤"
+            "value" : "直到對應的鍵盤"
           }
         }
       }
     },
     "externalChangeSwitchBack" : {
-      "comment" : "External change option: Keyameleon switches back to the keyboard's assigned input source.",
+      "comment" : "Pop-up option for Keep outside changes: the next key press switches back to the keyboard's input source.",
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "العودة إلى المصدر المعيّن"
+            "value" : "حتى الضغطة التالية"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Switch back"
+            "value" : "Until next key press"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Volver a la asignada"
+            "value" : "Hasta la siguiente tecla"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rétablir"
+            "value" : "Jusqu’à la prochaine frappe"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ripristina"
+            "value" : "Fino al prossimo tasto"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "元に戻す"
+            "value" : "次のキー入力まで"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "원래대로 전환"
+            "value" : "다음 키 입력까지"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "切换回来"
+            "value" : "直到下一次按键"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "切換回來"
+            "value" : "直到下一次按鍵"
           }
         }
       }
     },
     "externalChangeTitle" : {
-      "comment" : "Setting label: what Keyameleon does when something other than Keyameleon changes the input source.",
+      "comment" : "Row label for the pop-up that sets how long Keyameleon keeps an input source changed outside it.",
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "عند تغيير مصدر الإدخال من خارج التطبيق"
+            "value" : "الإبقاء على التغييرات الخارجية"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "When input source changes externally"
+            "value" : "Keep outside changes"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Si la fuente de entrada cambia externamente"
+            "value" : "Mantener cambios externos"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Si la méthode de saisie change ailleurs"
+            "value" : "Conserver les changements externes"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quando la sorgente di input cambia dall’esterno"
+            "value" : "Mantieni le modifiche esterne"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "入力ソースがほかの方法で変更されたとき"
+            "value" : "外部での変更を維持"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "입력 소스가 외부에서 변경될 때"
+            "value" : "외부 변경 유지"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "输入法被其他方式更改时"
+            "value" : "保留外部更改"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "輸入方式從外部更改時"
+            "value" : "保留外部變更"
           }
         }
       }
