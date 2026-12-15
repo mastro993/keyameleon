@@ -1,3 +1,4 @@
+import re
 import subprocess
 import tempfile
 import unittest
@@ -52,8 +53,10 @@ source <(sed -n -e '/^PRODUCTS_PATH=/p' -e '/^TEST_DERIVED_DATA_PATH=/p' -e '/^T
     -e '/^kill_leftover_derived_data_keyameleon()/,/^}/p' Scripts/run.sh)
 input="$1"
 terminated="$2"
+preview_pattern="$3"
 functions[/bin/ps]='cat "$input"'
 kill() { print -r -- "$1" >> "$terminated"; }
+pkill() { [[ "$1" == -f ]] && print -r -- "$2" > "$preview_pattern"; }
 kill_leftover_derived_data_keyameleon
 '''
         development = "/tmp/keyameleon-cleanup-test/build/Build/Products/Debug/Keyameleon (Dev).app/Contents/MacOS/Keyameleon"
@@ -61,6 +64,7 @@ kill_leftover_derived_data_keyameleon
         with tempfile.TemporaryDirectory() as directory:
             process_list = Path(directory) / "processes"
             terminated = Path(directory) / "terminated"
+            preview_pattern = Path(directory) / "preview-pattern"
             process_list.write_text(
                 f"1 {development}\n"
                 f"2 {development} -NSDocumentRevisionsDebugMode YES\n"
@@ -72,10 +76,22 @@ kill_leftover_derived_data_keyameleon
                 encoding="utf-8",
             )
             subprocess.run(
-                ("zsh", "-c", script, "test", str(process_list), str(terminated)),
+                ("zsh", "-c", script, "test", str(process_list), str(terminated),
+                 str(preview_pattern)),
                 cwd=ROOT, capture_output=True, text=True, check=True,
             )
             self.assertEqual(terminated.read_text(encoding="utf-8"), "1\n2\n6\n7\n")
+
+            # Xcode Previews run the Debug app from DerivedData, which blocks the test host.
+            pattern = re.compile(preview_pattern.read_text(encoding="utf-8").strip())
+            preview = ("/Users/dev/Library/Developer/Xcode/DerivedData/Keyameleon-abc/Build/"
+                       "Intermediates.noindex/Previews/macos/Keyameleon/Products/Debug/"
+                       "Keyameleon (Dev).app/Contents/MacOS/Keyameleon")
+            self.assertIsNotNone(pattern.search(preview))
+            for path in (development, test_host, "/Applications/Keyameleon.app/Contents/MacOS/Keyameleon",
+                         "/Users/dev/Library/Developer/Xcode/DerivedData/Keyameleon-abc/Build/"
+                         "Products/Debug/Keyameleon (Dev).app/Contents/MacOS/Keyameleon"):
+                self.assertIsNone(pattern.search(path), path)
 
     def test_open_replaces_only_this_checkouts_debug_app(self):
         app = f"{PRODUCTS}/Keyameleon (Dev).app"

@@ -39,7 +39,10 @@ build_app
         for command in commands[:2]:
             self.assertIn("CODE_SIGN_IDENTITY=-", command)
             self.assertIn("CODE_SIGNING_REQUIRED=NO", command)
+            # dyld rejects the ad hoc Sparkle framework under the hardened runtime.
+            self.assertIn("ENABLE_HARDENED_RUNTIME=NO", command)
         self.assertFalse(any(argument.startswith("CODE_SIGN") for argument in commands[2]))
+        self.assertFalse(any(argument.startswith("ENABLE_HARDENED_RUNTIME") for argument in commands[2]))
 
         # The ad hoc test app must never replace the signed app that `open` builds.
         def derived_data(command):
